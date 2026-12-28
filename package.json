@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --experimental-strip-types --import ./scripts/register-test-loader.mjs --test \"src/**/*.test.ts\""
   },
   "dependencies": {
     "@sentry/nextjs": "^11.29.0",
